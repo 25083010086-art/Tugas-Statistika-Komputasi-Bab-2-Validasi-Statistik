@@ -1,0 +1,1 @@
+# Tugas-Statistika-Komputasi-Bab-2-Validasi-Statistik
